@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-01T10:08:44Z",
+  "generated_at_utc": "2026-12-01T20:31:06Z",
   "dataset": "ip2country",
   "format": "tsv.gz",
   "source": {
@@ -11,12 +11,12 @@
   "artifacts": {
     "v4": {
       "file": "geo/country/latest/ip2country-v4.tsv.gz",
-      "sha256": "a62804468920101ee522fa6976d1ce851a7f8821c969c01c28a7ecda38e825f4",
-      "bytes": 3182682
+      "sha256": "9446afca23ef58321db44881c32cc90bec1bd2972c930c3a6169e00a6650a3d9",
+      "bytes": 3181809
     },
     "v6": {
       "file": "geo/country/latest/ip2country-v6.tsv.gz",
-      "sha256": "c3b377e526434dc2de8af27bc57849d16acaa80314c710821b4b6b0aa4225752",
+      "sha256": "124bdd64f430a658384bdd2a5c49608b9ea313dc783e782985e2291ea5be7bcf",
       "bytes": 1121461
     }
   }
